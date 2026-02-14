@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+
+# Flutter
+build/
+.dart_tool/
+.idea/
+.flutter-plugins-dependencies
+
+# ML Models
+*.h5
+*.pt
+*.pkl
