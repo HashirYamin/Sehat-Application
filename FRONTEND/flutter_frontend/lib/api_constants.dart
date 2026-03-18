@@ -35,6 +35,44 @@ class ApiConstants {
   static String get diseaseHistory =>
       '$baseUrlDevice/disease/history/';
 
+      // ---------------- WORKOUT MODULE ----------------
+
+// Get all workout categories
+static String get workoutCategories =>
+    "$baseUrlDevice/workout/categories/";
+
+// Get workouts of a category
+static String getWorkouts(int categoryId) =>
+    "$baseUrlDevice/workout/workouts/$categoryId/";
+
+// Get exercises of a workout
+static String getExercises(int workoutId) =>
+    "$baseUrlDevice/workout/exercises/$workoutId/";
+
+// Add workout schedule
+static String get addSchedule =>
+    "$baseUrlDevice/workout/schedule/add/";
+
+// List workout schedules
+static String get listSchedules =>
+    "$baseUrlDevice/workout/schedule/list/";
+
+// Delete schedule
+static String deleteSchedule(int id) =>
+    "$baseUrlDevice/workout/schedule/delete/$id/";
+
+// Add workout session (completed workout)
+static String get addSession =>
+    "$baseUrlDevice/workout/session/add/";
+
+// List workout session history
+static String get listSessions =>
+    "$baseUrlDevice/workout/session/list/";
+
+// AI recommendation
+static String get workoutRecommendation =>
+    "$baseUrlDevice/workout/recommend/";
+
   // ---------------- NUTRITION MODULE ----------------
   static String get logMealsCalories => '$baseUrlDevice/meals/logCalories/';
   static String get logMeals => '$baseUrlDevice/meals/log/';

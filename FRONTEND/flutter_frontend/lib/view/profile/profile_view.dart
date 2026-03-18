@@ -39,12 +39,12 @@ class _ProfileViewState extends State<ProfileView> {
   ];
   @override
   Widget build(BuildContext context) {
-    final firstName = widget.userData?['firstname'] ?? 'Guest';
-    final lastname = widget.userData?['lastname'] ?? ' ';
-    final email = widget.userData?['email'] ?? ' email@gmail.com';
-    final gender = widget.userData?['gender'] ?? 'Male';
-    final weight = widget.userData?['weight'] ?? '80';
-    final heightInCm = widget.userData?['height'] ?? '170';
+    final firstName = widget.userData?['UserFirstName'] ?? 'Guest';
+final lastname = widget.userData?['UserLastName'] ?? '';
+final email = widget.userData?['UserEmail'] ?? 'email@gmail.com';
+final gender = widget.userData?['UserGender'] ?? 'Male';
+final weight = widget.userData?['UserWeight']?.toString() ?? '0';
+final heightInCm = widget.userData?['UserHeight']?.toString() ?? '0';
 
     return Scaffold(
       appBar: AppBar(

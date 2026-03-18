@@ -41,7 +41,7 @@ class GetSleepLineChartData(APIView):
         
         # Get sleep logs for the last 7 days
         sleep_logs = SleepLog.objects.filter(
-            user__UserID=user_id,
+            user_id=user_id,
             date__range=[start_date, end_date]
         ).order_by('date')
         

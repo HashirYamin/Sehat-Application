@@ -1,7 +1,8 @@
 
 from django.db import models
 from django.utils import timezone
-from userManagement.models import User  # import your custom User model
+from django.contrib.auth import get_user_model
+User = get_user_model()# import your custom User model
 
 class SleepLog(models.Model):
     user = models.ForeignKey(User, on_delete=models.CASCADE, related_name="sleep_logs")

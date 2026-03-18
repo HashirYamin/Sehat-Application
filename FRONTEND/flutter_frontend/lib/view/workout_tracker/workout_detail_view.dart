@@ -1,7 +1,7 @@
 import 'package:flutter_frontend/common/colo_extension.dart';
 import 'package:flutter_frontend/common_widget/icon_title_next_row.dart';
 import 'package:flutter_frontend/common_widget/round_button.dart';
-import 'package:flutter_frontend/view/workout_tracker/exercises_stpe_details.dart';
+import 'package:flutter_frontend/view/workout_tracker/exercises_step_details.dart';
 import 'package:flutter_frontend/view/workout_tracker/workout_schedule_view.dart';
 import 'package:flutter/material.dart';
 
