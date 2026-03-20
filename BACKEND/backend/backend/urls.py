@@ -9,5 +9,4 @@ urlpatterns = [
     path('disease/', include('mlmodels.urls')),
     path('meals/', include('nurition_tracker.urls')),
     path('workout/', include('workout.urls')),
-
 ]
